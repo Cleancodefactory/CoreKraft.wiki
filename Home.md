@@ -1,1 +1,1 @@
-# [FAQ](/FAQ)
+# [FAQ](Cleancodefactory/CoreKraft/wiki/FAQ)
